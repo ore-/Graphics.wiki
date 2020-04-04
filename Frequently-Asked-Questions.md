@@ -1,4 +1,4 @@
-# FAQ
+# FAQ (English)
 ## I can't open the menu
 ### I don't know what the key is
 F5 by default. You can always change your keybindings with BepinEx Config Files.
